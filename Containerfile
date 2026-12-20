@@ -12,7 +12,7 @@ RUN go build -o ./build/main ./cmd/...
 
 # ---
 
-FROM ghcr.io/markormesher/scratch:v0.4.33@sha256:25ff21b6de96b36cf27fb47a9a98f4ac1f7f9acf8cf17c2d219ab28b5e244b48
+FROM ghcr.io/markormesher/scratch:v0.4.34@sha256:b58f3371e0e66b63a0b6d1bb5e4c9e0f8963d47b53cc129c0dcbf7264d09c1ee
 WORKDIR /app
 
 COPY --from=builder /app/build/main /usr/local/bin/darwin-to-mqtt
